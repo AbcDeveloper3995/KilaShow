@@ -1,0 +1,203 @@
+{
+  "packages": [
+    {
+      "id": "fiesta-light",
+      "name": "Paquete Básico - Fiesta Light",
+      "slug": "fiesta-light",
+      "recommendedFor": [
+        "Cumpleaños",
+        "Fiestas privadas",
+        "Eventos pequeños",
+        "Reuniones familiares"
+      ],
+      "capacity": {
+        "maxGuests": 100,
+        "label": "Ideal hasta 100 personas"
+      },
+      "duration": {
+        "djHours": 5
+      },
+      "shortDescription": "Paquete ideal para eventos pequeños que necesitan sonido profesional, iluminación básica y DJ durante toda la celebración.",
+      "features": {
+        "audio": [
+          "2 bocinas activas de alta potencia",
+          "1 consola de sonido",
+          "1 micrófono para animaciones o karaoke",
+          "Cableado y conexiones completas"
+        ],
+        "lighting": [
+          "4 luces LED de colores",
+          "Soporte y estructura para montaje",
+          "1 máquina de humo para ambientación"
+        ],
+        "djBooth": [
+          "Cabina iluminada con diseño elegante",
+          "Controlador profesional de DJ",
+          "Laptop con repertorio musical actualizado",
+          "Servicio de DJ por 5 horas"
+        ],
+        "setup": [
+          "Transporte incluido",
+          "Instalación y pruebas de sonido",
+          "Cableado organizado",
+          "Presentación visual limpia"
+        ]
+      },
+      "highlight": "La mejor opción para fiestas de hasta 100 invitados."
+    },
+    {
+      "id": "paquete-sencillo",
+      "name": "Paquete Sencillo",
+      "slug": "paquete-sencillo",
+      "recommendedFor": [
+        "Cumpleaños",
+        "Eventos sociales",
+        "Karaoke",
+        "Reuniones privadas"
+      ],
+      "capacity": {
+        "maxGuests": 120,
+        "label": "Ideal para eventos pequeños y medianos"
+      },
+      "duration": {
+        "djHours": 5
+      },
+      "shortDescription": "Solución práctica con sonido profesional, iluminación básica y DJ para eventos que buscan una experiencia sencilla pero completa.",
+      "features": {
+        "audio": [
+          "2 bocinas activas de 1000W cada una",
+          "1 consola de sonido",
+          "1 micrófono para animación o karaoke",
+          "Cableado profesional de alta calidad"
+        ],
+        "lighting": [
+          "2 luces LED",
+          "1 máquina de humo"
+        ],
+        "djBooth": [
+          "Controlador profesional de DJ",
+          "Cabina frontal iluminada tipo LED",
+          "Laptop con música actualizada",
+          "Servicio de DJ por 5 horas"
+        ],
+        "setup": [
+          "Transporte incluido",
+          "Instalación profesional",
+          "Pruebas previas de sonido e iluminación",
+          "Cableado organizado"
+        ]
+      },
+      "highlight": "Perfecto para quienes buscan calidad profesional con una configuración compacta."
+    },
+    {
+      "id": "fiesta-plus",
+      "name": "Paquete Intermedio - Fiesta Plus",
+      "slug": "fiesta-plus",
+      "recommendedFor": [
+        "Bodas",
+        "XV años",
+        "Eventos corporativos",
+        "Fiestas medianas"
+      ],
+      "capacity": {
+        "maxGuests": 200,
+        "label": "Ideal hasta 200 personas"
+      },
+      "duration": {
+        "djHours": 5
+      },
+      "shortDescription": "Experiencia más completa con mayor potencia de audio, iluminación robótica y ambientación tipo discoteca.",
+      "features": {
+        "audio": [
+          "4 bocinas activas de alta potencia",
+          "1 consola de sonido",
+          "1 micrófono para animaciones o karaoke",
+          "Cableado profesional"
+        ],
+        "lighting": [
+          "4 luces robóticas Moving Hex",
+          "4 luces LED para ambiente discoteca",
+          "Soportes y estructuras especiales"
+        ],
+        "djBooth": [
+          "Controlador profesional de DJ",
+          "Cabina iluminada tipo LED",
+          "Sistema profesional de conexiones"
+        ],
+        "setup": [
+          "Transporte incluido",
+          "Instalación y pruebas previas",
+          "Montaje profesional",
+          "Presentación visual limpia"
+        ]
+      },
+      "highlight": "Ideal para eventos que requieren mayor impacto visual y cobertura de sonido."
+    },
+    {
+      "id": "vip",
+      "name": "Paquete VIP",
+      "slug": "vip",
+      "recommendedFor": [
+        "Bodas",
+        "Eventos empresariales",
+        "Conciertos privados",
+        "Fiestas premium"
+      ],
+      "capacity": {
+        "minGuests": 300,
+        "maxGuests": 400,
+        "label": "Ideal de 300 a 400 personas"
+      },
+      "duration": {
+        "djHours": 6,
+        "liveMusicHours": 1
+      },
+      "shortDescription": "La experiencia premium con sonido de gran cobertura, efectos especiales, música en vivo y producción profesional.",
+      "features": {
+        "audio": [
+          "6 bocinas activas de 1000W cada una",
+          "1 consola de sonido",
+          "2 micrófonos para animación o karaoke",
+          "Cableado profesional de alta calidad"
+        ],
+        "lighting": [
+          "4 luces robóticas",
+          "8 luces LED para ambiente discoteca",
+          "2 máquinas de humo",
+          "4 máquinas de fuego",
+          "Estructuras y soportes profesionales"
+        ],
+        "djBooth": [
+          "Cabina LED premium",
+          "Laptop profesional de DJ",
+          "Repertorio musical actualizado",
+          "Servicio de DJ por 6 horas"
+        ],
+        "liveMusic": [
+          "1 hora de música en vivo",
+          "Agrupación con música latina"
+        ],
+        "setup": [
+          "Transporte incluido",
+          "Instalación profesional",
+          "Pruebas de sonido e iluminación",
+          "Cableado organizado",
+          "Presentación visual premium"
+        ]
+      },
+      "highlight": "Producción completa para eventos de gran escala con efectos especiales y música en vivo.",
+      "featured": true
+    }
+  ],
+  "businessInfo": {
+    "phone": "+529981035682",
+    "whatsapp": "+529981035682",
+    "tagline": "Estás a un clic de tu evento perfecto.",
+    "eventTypes": [
+      "Cumpleaños",
+      "Bodas",
+      "Eventos empresariales",
+      "Fiestas privadas"
+    ]
+  }
+}
