@@ -39,13 +39,13 @@ const HeroSection = () => {
               Producción premium de espectáculos, shows en vivo y entretenimiento corporativo diseñado para impactar.
             </Typography>
             
-            <Box sx={{ display: 'flex', gap: 3, flexWrap: 'wrap' }}>
+            <Box sx={{ display: 'flex', gap: 3, flexDirection: { xs: 'column', sm: 'row' }, width: { xs: '100%', sm: 'auto' } }}>
               <Button 
                 variant="contained" 
                 size="large"
                 href="#services"
                 endIcon={<ArrowRight />}
-                sx={{ py: 1.5, px: 4, fontSize: '1.1rem' }}
+                sx={{ py: 1.5, px: 4, fontSize: '1.1rem', width: { xs: '100%', sm: 'auto' } }}
               >
                 Ver Paquetes
               </Button>
@@ -54,7 +54,7 @@ const HeroSection = () => {
                 size="large"
                 href="#contact"
                 sx={{ 
-                  py: 1.5, px: 4, fontSize: '1.1rem',
+                  py: 1.5, px: 4, fontSize: '1.1rem', width: { xs: '100%', sm: 'auto' },
                   borderColor: 'rgba(255,255,255,0.3)',
                   color: 'white',
                   '&:hover': { borderColor: 'white', bgcolor: 'rgba(255,255,255,0.05)' }
